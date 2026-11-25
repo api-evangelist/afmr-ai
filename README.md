@@ -106,7 +106,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Afmr Ai Agentic Access](https://apis.io/agentic-access/afmr-ai/afmr-ai-agentic-access/)
+- [Agent Failure Mode Registry Agentic Access](https://apis.io/agentic-access/afmr-ai/afmr-ai-agentic-access/)
 
 #### JSON Schema (1)
 
@@ -118,27 +118,33 @@ The data models the API reads and writes.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Afmr Ai Discovery Api Overlay](https://apis.io/overlays/afmr-ai/afmr-ai-discovery-api-overlay/)
+- [Agent Failure Mode Registry Discovery Api Overlay](https://apis.io/overlays/afmr-ai/afmr-ai-discovery-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agent Failure Mode Registry API Rules](https://apis.io/rules/afmr-ai/afmr-ai-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Afmr Ai Authentication](https://apis.io/security/afmr-ai/afmr-ai-authentication/)
-- [Afmr Ai Domain Security](https://apis.io/security/afmr-ai/afmr-ai-domain-security/)
-- [Afmr Ai Vulnerability Disclosure](https://apis.io/security/afmr-ai/afmr-ai-vulnerability-disclosure/)
+- [Agent Failure Mode Registry Authentication](https://apis.io/security/afmr-ai/afmr-ai-authentication/)
+- [Agent Failure Mode Registry Domain Security](https://apis.io/security/afmr-ai/afmr-ai-domain-security/)
+- [Agent Failure Mode Registry Vulnerability Disclosure](https://apis.io/security/afmr-ai/afmr-ai-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Afmr Ai Plans Pricing](https://apis.io/plans/afmr-ai/afmr-ai-plans-pricing/)
+- [Agent Failure Mode Registry Plans Pricing](https://apis.io/plans/afmr-ai/afmr-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Afmr Ai Rate Limits](https://apis.io/rate-limits/afmr-ai/afmr-ai-rate-limits/)
+- [Agent Failure Mode Registry Rate Limits](https://apis.io/rate-limits/afmr-ai/afmr-ai-rate-limits/)
 
 ## Where to find this API
 
@@ -152,18 +158,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 35.3** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 38.6** — thin · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 47.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Discoverability | 85.0 |
+| Contract quality | 52.3 |
+| Contract governance | 31.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 42.3 |
 | Access clarity | 0.0 |
 
-**Agent readiness 32.1** — agent-ready
+**Agent readiness 38.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,7 +179,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -188,6 +194,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 
